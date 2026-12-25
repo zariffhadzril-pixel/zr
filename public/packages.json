@@ -1,0 +1,23 @@
+[
+  { "id": "70", "diamonds": "70", "price": 6.00, "label": "Mula cepat" },
+  { "id": "140", "diamonds": "140", "price": 11.00, "label": "" },
+  { "id": "284", "diamonds": "284", "price": 20.00, "label": "Popular" },
+  { "id": "355", "diamonds": "355", "price": 26.00, "label": "" },
+  { "id": "429", "diamonds": "429", "price": 31.00, "label": "" },
+  { "id": "513", "diamonds": "513", "price": 35.00, "label": "Nilai hebat" },
+  { "id": "716", "diamonds": "716", "price": 51.00, "label": "" },
+  { "id": "1085", "diamonds": "1085", "price": 78.00, "label": "" },
+  { "id": "1285", "diamonds": "1285", "price": 93.00, "label": "" },
+  { "id": "1446", "diamonds": "1446", "price": 103.00, "label": "" },
+  { "id": "1530", "diamonds": "1530", "price": 109.00, "label": "" },
+  { "id": "1712", "diamonds": "1712", "price": 118.00, "label": "" },
+  { "id": "2015", "diamonds": "2015", "price": 145.00, "label": "" },
+  { "id": "2302", "diamonds": "2302", "price": 165.00, "label": "" },
+  { "id": "3274", "diamonds": "3274", "price": 228.00, "label": "Paling berbaloi" },
+  { "id": "4562", "diamonds": "4562", "price": 321.00, "label": "" },
+  { "id": "5138", "diamonds": "5138", "price": 361.00, "label": "" },
+  { "id": "6092", "diamonds": "6092", "price": 425.00, "label": "" },
+  { "id": "6668", "diamonds": "6668", "price": 455.00, "label": "" },
+  { "id": "9377", "diamonds": "9377", "price": 648.00, "label": "" },
+  { "id": "weekly-pass", "diamonds": "Weekly Diamond Pass", "price": 8.40, "label": "WDP" }
+]

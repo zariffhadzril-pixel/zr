@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: zrs-store
+    runtime: python
+    region: singapore
+    plan: starter
+    buildCommand: python -m py_compile server.py
+    startCommand: python server.py
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: OWNER_WHATSAPP
+        value: "+601158545452"
+      - key: ADMIN_PASSWORD
+        generateValue: true
+    disk:
+      name: zrs-store-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
