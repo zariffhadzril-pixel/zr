@@ -3,7 +3,7 @@ services:
     name: zrs-store
     runtime: python
     region: singapore
-    plan: 0.5c-512mb
+    plan: free
     buildCommand: python -m py_compile server.py
     startCommand: python server.py
     healthCheckPath: /
@@ -14,7 +14,3 @@ services:
         value: "+601158545452"
       - key: ADMIN_PASSWORD
         generateValue: true
-    disk:
-      name: zrs-store-data
-      mountPath: /opt/render/project/src/data
-      sizeGB: 1

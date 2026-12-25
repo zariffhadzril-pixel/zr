@@ -91,14 +91,13 @@ class AccountListingTests(unittest.TestCase):
         self.assertEqual(server.validate_account({**account, "price": "0.50"})[1],
                          "Harga akaun mestilah antara RM1.00 hingga RM1,000,000.00.")
 
-    def test_supplied_account_photos_are_separate_unpriced_listings(self):
+    def test_seeded_account_listings_do_not_reference_unhosted_photos(self):
         with tempfile.TemporaryDirectory() as directory:
             with patch.object(server, "ACCOUNTS_FILE", Path(directory) / "accounts.json"):
                 listings = server.read_accounts()
                 self.assertEqual(len(listings), 10)
-                self.assertEqual(len({item["image"] for item in listings}), 10)
+                self.assertTrue(all(not item["image"] for item in listings))
                 self.assertTrue(all(item["price"] is None for item in listings))
-                self.assertTrue(all((server.PUBLIC / item["image"].lstrip("/")).is_file() for item in listings))
                 _, error = server.validate_order_input({
                     "kind": "account",
                     "accountId": listings[0]["id"],
@@ -114,7 +113,7 @@ class AccountListingTests(unittest.TestCase):
             "description": "Koleksi skin Collector dengan rank tinggi.",
             "rank": "Exalted Collector V",
             "skins": "273",
-            "image": "/account-images/account-01.jpeg",
+            "image": "",
         })
         self.assertIsNone(error)
         self.assertIsNone(details["amount_sen"])
