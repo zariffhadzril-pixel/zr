@@ -23,7 +23,7 @@ Do not put game passwords, recovery codes or other account login secrets in list
 Copy `.env.example` to `.env` and set:
 
 1. **Billplz**: `BILLPLZ_API_KEY`, `BILLPLZ_X_SIGNATURE_KEY`, and `BILLPLZ_COLLECTION_ID`. Start with a Billplz sandbox account and set `BILLPLZ_SANDBOX=true`.
-2. **Public HTTPS site URL**: `PUBLIC_BASE_URL`. Billplz requires the callback and redirect URLs to be publicly reachable HTTPS endpoints on port 443. A local URL will not receive callbacks.
+2. **Public HTTPS site URL**: `PUBLIC_BASE_URL`. The Render Blueprint sets this storefront's URL automatically; on other hosts, set it to the site's HTTPS origin. Billplz requires callback and redirect URLs to be publicly reachable on port 443. A local URL will not receive callbacks.
 3. **Email receipts**: `RESEND_API_KEY` and a verified `RECEIPT_FROM_EMAIL`.
 4. **WhatsApp owner alerts**: `WHATSAPP_WEBHOOK_URL` and, if required by your provider, `WHATSAPP_WEBHOOK_TOKEN`. Set `OWNER_WHATSAPP` to the destination number in international format.
 5. **Owner listing manager**: set a unique `ADMIN_PASSWORD` with at least 12 characters.

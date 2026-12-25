@@ -12,5 +12,7 @@ services:
         value: 0.0.0.0
       - key: OWNER_WHATSAPP
         value: "+601158545452"
+      - key: PUBLIC_BASE_URL
+        value: https://zrs-store.onrender.com
       - key: ADMIN_PASSWORD
         generateValue: true
