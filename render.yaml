@@ -3,7 +3,7 @@ services:
     name: zrs-store
     runtime: python
     region: singapore
-    plan: starter
+    plan: 0.5c-512mb
     buildCommand: python -m py_compile server.py
     startCommand: python server.py
     healthCheckPath: /
